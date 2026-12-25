@@ -42,6 +42,3 @@ Run `node test.cjs` to check URL validation, middle-click handling, message erro
 
 Расширение откладывает загрузку Reels, открытых средней кнопкой мыши, до перехода на соответствующую вкладку. Другие сайты и обычные клики не затрагиваются. Для установки скачай репозиторий, распакуй его и загрузи папку через `chrome://extensions` → «Режим разработчика» → «Загрузить распакованное расширение».
 
-## Author
-
-[Alexander (@killerzzz264)](https://github.com/killerzzz264)
